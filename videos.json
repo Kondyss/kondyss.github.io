@@ -1,5 +1,11 @@
 [
   {
+    "videoId": "k_D9CoIxUgE",
+    "title": "Pojechałem do Jonathana spytać go o polską wersję PoE 2 | Developer Interview Munich",
+    "thumb": "https://img.youtube.com/vi/k_D9CoIxUgE/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=k_D9CoIxUgE"
+  },
+  {
     "videoId": "WTqkAk1c4gQ",
     "title": "Zaczynasz Path of Exile 2 za darmo? Rady od samego twórcy gry",
     "thumb": "https://img.youtube.com/vi/WTqkAk1c4gQ/hqdefault.jpg",
@@ -40,11 +46,5 @@
     "title": "1.0 zmienia wszystko w Path of Exile 2 - te klasy zyskają najwięcej!",
     "thumb": "https://img.youtube.com/vi/kCrZmS-KkxU/hqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=kCrZmS-KkxU"
-  },
-  {
-    "videoId": "euT31KFYBLk",
-    "title": "Shadow vs Duelist w Path of Exile 2 1.0 - która klasa na start?",
-    "thumb": "https://img.youtube.com/vi/euT31KFYBLk/hqdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=euT31KFYBLk"
   }
 ]

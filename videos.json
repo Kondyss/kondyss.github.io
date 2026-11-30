@@ -1,5 +1,11 @@
 [
   {
+    "videoId": "k7JEgiZkdb0",
+    "title": "Mój Starter na Sezon Gambitu - Paladyn Aura Światłości【Poradnik \"Od Zera\" | Diablo 4】",
+    "thumb": "https://img.youtube.com/vi/k7JEgiZkdb0/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=k7JEgiZkdb0"
+  },
+  {
     "videoId": "2B52jRhfmc0",
     "title": "Kim lepiej zacząć? - Rozmawiamy o Path of Exile 2 1.0 | Podcast",
     "thumb": "https://img.youtube.com/vi/2B52jRhfmc0/hqdefault.jpg",
@@ -40,11 +46,5 @@
     "title": "Wielkie zmiany balansu, brak uberów i co dalej z PoE 1? - Podsumowanie wywiadów z Path of Exile 2",
     "thumb": "https://img.youtube.com/vi/94gUgSuPQaM/hqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=94gUgSuPQaM"
-  },
-  {
-    "videoId": "l44nGCGpHKY",
-    "title": "Progres po 24h od startu! - Jak przejść na Static Strike Juggernauta i porady do buildu",
-    "thumb": "https://img.youtube.com/vi/l44nGCGpHKY/hqdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=l44nGCGpHKY"
   }
 ]
